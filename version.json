@@ -1,7 +1,12 @@
 {
-  "versao": "4.7.0",
-  "urlDownload": "",
+  "versao": "4.7.1",
+  "urlDownload": "https://github.com/Pradomp3/PainelUniversal-Updates",
   "sha256": "",
-  "novidades": [],
-  "correcoes": []
+  "novidades": [
+    "Teste da janela neon de atualização",
+    "Setinha verde animada no cabeçalho"
+  ],
+  "correcoes": [
+    "Tudo funcionando perfeitamente!"
+  ]
 }
